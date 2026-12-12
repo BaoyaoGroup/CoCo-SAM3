@@ -1,0 +1,27 @@
+{
+  "name": "voc20",
+  "display_name": "V20",
+  "num_classes": 20,
+  "expected_images": 1449,
+  "vocabulary": "vocab/cls_voc20.txt",
+  "model": {
+    "confidence_threshold": 0.3,
+    "topk_inst": 30,
+    "prompt_chunk_size": 16,
+    "tau_prior": 0.1,
+    "lambda_prior": 0.7,
+    "beta_presence": 0.1,
+    "bg_thr": 0.0,
+    "bg_idx": 255,
+    "ig_thr": 0.0
+  },
+  "data": {
+    "root": "VOCdevkit/VOC2012",
+    "image_dir": "JPEGImages",
+    "label_dir": "SegmentationClass",
+    "image_suffix": ".jpg",
+    "label_suffix": ".png",
+    "split": "ImageSets/Segmentation/val.txt",
+    "label_encoding": "one_based_ignore_zero"
+  }
+}

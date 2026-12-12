@@ -1,0 +1,27 @@
+{
+  "name": "city",
+  "display_name": "City",
+  "num_classes": 19,
+  "expected_images": 500,
+  "vocabulary": "vocab/cls_city_scapes.txt",
+  "model": {
+    "confidence_threshold": 0.3,
+    "topk_inst": 30,
+    "prompt_chunk_size": 16,
+    "tau_prior": 0.1,
+    "lambda_prior": 0.7,
+    "beta_presence": 0.1,
+    "bg_thr": 0.0,
+    "bg_idx": 255,
+    "ig_thr": 0.0
+  },
+  "data": {
+    "root": "cityscapes",
+    "image_dir": "leftImg8bit/val",
+    "label_dir": "gtFine/val",
+    "image_suffix": "_leftImg8bit.png",
+    "label_suffix": "_gtFine_labelTrainIds.png",
+    "split": null,
+    "label_encoding": "cityscapes_train_ids"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ade",
+  "display_name": "ADE",
+  "num_classes": 150,
+  "expected_images": 2000,
+  "vocabulary": "vocab/cls_ade20k.txt",
+  "model": {
+    "confidence_threshold": 0.3,
+    "topk_inst": 30,
+    "prompt_chunk_size": 16,
+    "tau_prior": 0.1,
+    "lambda_prior": 0.7,
+    "beta_presence": 0.1,
+    "bg_thr": 0.0,
+    "bg_idx": 255,
+    "ig_thr": 0.0
+  },
+  "data": {
+    "root": "ade/ADEChallengeData2016",
+    "image_dir": "images/validation",
+    "label_dir": "annotations/validation",
+    "image_suffix": ".jpg",
+    "label_suffix": ".png",
+    "split": null,
+    "label_encoding": "one_based_ignore_zero"
+  }
+}

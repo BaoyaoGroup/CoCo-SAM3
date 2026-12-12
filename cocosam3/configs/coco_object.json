@@ -1,0 +1,27 @@
+{
+  "name": "coco_object",
+  "display_name": "COCO-O",
+  "num_classes": 81,
+  "expected_images": 5000,
+  "vocabulary": "vocab/cls_coco_object.txt",
+  "model": {
+    "confidence_threshold": 0.3,
+    "topk_inst": 30,
+    "prompt_chunk_size": 16,
+    "tau_prior": 0.2,
+    "lambda_prior": 0.08,
+    "beta_presence": 0.0,
+    "bg_thr": 0.5,
+    "bg_idx": 0,
+    "ig_thr": 0.0
+  },
+  "data": {
+    "root": "coco_stuff164k",
+    "image_dir": "images/val2017",
+    "label_dir": "annotations/val2017",
+    "image_suffix": ".jpg",
+    "label_suffix": "_instanceTrainIds.png",
+    "split": null,
+    "label_encoding": "zero_based"
+  }
+}

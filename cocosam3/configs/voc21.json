@@ -1,0 +1,27 @@
+{
+  "name": "voc21",
+  "display_name": "V21",
+  "num_classes": 21,
+  "expected_images": 1449,
+  "vocabulary": "vocab/cls_voc21.txt",
+  "model": {
+    "confidence_threshold": 0.3,
+    "topk_inst": 30,
+    "prompt_chunk_size": 16,
+    "tau_prior": 0.2,
+    "lambda_prior": 0.08,
+    "beta_presence": 0.0,
+    "bg_thr": 0.5,
+    "bg_idx": 0,
+    "ig_thr": 0.0
+  },
+  "data": {
+    "root": "VOCdevkit/VOC2012",
+    "image_dir": "JPEGImages",
+    "label_dir": "SegmentationClass",
+    "image_suffix": ".jpg",
+    "label_suffix": ".png",
+    "split": "ImageSets/Segmentation/val.txt",
+    "label_encoding": "zero_based"
+  }
+}

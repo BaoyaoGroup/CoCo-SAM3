@@ -1,0 +1,27 @@
+{
+  "name": "context60",
+  "display_name": "PC60",
+  "num_classes": 60,
+  "expected_images": 5105,
+  "vocabulary": "vocab/cls_context60.txt",
+  "model": {
+    "confidence_threshold": 0.3,
+    "topk_inst": 30,
+    "prompt_chunk_size": 16,
+    "tau_prior": 0.1,
+    "lambda_prior": 0.7,
+    "beta_presence": 0.1,
+    "bg_thr": 0.0,
+    "bg_idx": 0,
+    "ig_thr": 0.0
+  },
+  "data": {
+    "root": "VOCdevkit/VOC2010",
+    "image_dir": "JPEGImages",
+    "label_dir": "SegmentationClassContext",
+    "image_suffix": ".jpg",
+    "label_suffix": ".png",
+    "split": "ImageSets/SegmentationContext/val.txt",
+    "label_encoding": "zero_based"
+  }
+}
